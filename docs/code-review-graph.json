@@ -1,0 +1,22 @@
+{
+  "project": "Libretas Amar",
+  "generated": "2026-04-28T05:14:00-06:00",
+  "lastCommit": "b1cf65f",
+  "phase": "Phase 1",
+  "structure": {
+    "docs/": { "count": 5, "purpose": "Project documentation and roadmap" },
+    "src/": { "count": 0, "purpose": "Source code (Vite + Vanilla JS)" },
+    "public/": { "count": 0, "purpose": "Static assets" }
+  },
+  "riskZones": [
+    "src/parallax.js",
+    "src/styles.css"
+  ],
+  "dependencies": {
+    "PROJECT_STATE.md": ["ROADMAP.md"],
+    "CLAUDE.md": ["PROJECT_STATE.md"]
+  },
+  "metadata": {
+    "regenerate": "after phase advance or architectural changes"
+  }
+}
