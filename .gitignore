@@ -1,0 +1,14 @@
+# Large design files
+*.ai
+*.pdf
+*.tmp
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+dist/
+.env
